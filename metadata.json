@@ -1,0 +1,5 @@
+{
+  "name": "prism online price comparision",
+  "description": "Real-time product price comparison engine powered by Gemini Search Grounding. Instantly find and compare deals across major e-commerce platforms.",
+  "requestFramePermissions": []
+}
